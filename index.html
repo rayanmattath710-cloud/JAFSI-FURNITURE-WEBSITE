@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="JAFSI FURNITURE - Premium and Luxury Furniture for your elegant spaces. Order easily via WhatsApp.">
+    <title>JAFSI FURNITURE - Premium Living</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;300;400;500;700&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-text">JAFSI<span class="logo-accent">.</span></span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#collection">Collection</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+            <a href="#" class="nav-contact" onclick="openWhatsApp('General Inquiry')">
+                <i class="ri-whatsapp-line"></i> Contact Us
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h2 class="subtitle fade-in">Timeless Elegance</h2>
+            <h1 class="title fade-in delay-1">Refine Your <br>Living Space</h1>
+            <p class="desc fade-in delay-2">Discover our exclusive collection of luxury furniture crafted for those who appreciate the finer things in life.</p>
+            <div class="hero-actions fade-in delay-3">
+                <a href="#collection" class="btn btn-primary">Explore Collection</a>
+                <a href="#" class="btn btn-outline" onclick="openWhatsApp('Custom Design Consultation')">Book Consultation</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Collection Section -->
+    <section id="collection" class="collection-section">
+        <div class="section-header">
+            <h2 class="section-title">Curated Pieces</h2>
+            <p class="section-desc">Handpicked masterpieces that define comfort and luxury.</p>
+        </div>
+
+        <div class="product-grid">
+            <!-- Product 1 -->
+            <div class="product-card">
+                <div class="product-image-container">
+                    <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Velvet Lounge Chair" class="product-image">
+                    <div class="product-overlay">
+                        <button class="btn btn-icon" onclick="openWhatsApp('Velvet Lounge Chair', '$450')" title="Order on WhatsApp">
+                            <i class="ri-whatsapp-fill"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Seating</span>
+                    <h3 class="product-name">Velvet Lounge Chair</h3>
+                    <p class="product-price">$450.00</p>
+                </div>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="product-card">
+                <div class="product-image-container">
+                    <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Minimalist Oak Bed" class="product-image">
+                    <div class="product-overlay">
+                        <button class="btn btn-icon" onclick="openWhatsApp('Minimalist Oak Bed', '$1,200')" title="Order on WhatsApp">
+                            <i class="ri-whatsapp-fill"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Bedroom</span>
+                    <h3 class="product-name">Minimalist Oak Bed</h3>
+                    <p class="product-price">$1,200.00</p>
+                </div>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="product-card">
+                <div class="product-image-container">
+                    <img src="https://images.unsplash.com/photo-1533090481720-856c6e3c1fdc?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Marble Dining Table" class="product-image">
+                    <div class="product-overlay">
+                        <button class="btn btn-icon" onclick="openWhatsApp('Marble Dining Table', '$850')" title="Order on WhatsApp">
+                            <i class="ri-whatsapp-fill"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Dining</span>
+                    <h3 class="product-name">Marble Dining Table</h3>
+                    <p class="product-price">$850.00</p>
+                </div>
+            </div>
+
+            <!-- Product 4 -->
+            <div class="product-card">
+                <div class="product-image-container">
+                    <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Modern Sofa Set" class="product-image">
+                    <div class="product-overlay">
+                        <button class="btn btn-icon" onclick="openWhatsApp('Modern Sofa Set', '$1,500')" title="Order on WhatsApp">
+                            <i class="ri-whatsapp-fill"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Living Room</span>
+                    <h3 class="product-name">Modern Sofa Set</h3>
+                    <p class="product-price">$1,500.00</p>
+                </div>
+            </div>
+            
+            <!-- Product 5 -->
+            <div class="product-card">
+                <div class="product-image-container">
+                    <img src="https://images.unsplash.com/photo-1540574163026-643ea20d25b5?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Classic Sideboard" class="product-image">
+                    <div class="product-overlay">
+                        <button class="btn btn-icon" onclick="openWhatsApp('Classic Sideboard', '$620')" title="Order on WhatsApp">
+                            <i class="ri-whatsapp-fill"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Storage</span>
+                    <h3 class="product-name">Classic Sideboard</h3>
+                    <p class="product-price">$620.00</p>
+                </div>
+            </div>
+
+            <!-- Product 6 -->
+            <div class="product-card">
+                <div class="product-image-container">
+                    <img src="https://images.unsplash.com/photo-1567016432779-094069806bea?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Accent Coffee Table" class="product-image">
+                    <div class="product-overlay">
+                        <button class="btn btn-icon" onclick="openWhatsApp('Accent Coffee Table', '$290')" title="Order on WhatsApp">
+                            <i class="ri-whatsapp-fill"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Living Room</span>
+                    <h3 class="product-name">Accent Coffee Table</h3>
+                    <p class="product-price">$290.00</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="feature">
+            <i class="ri-truck-line feature-icon"></i>
+            <h3>Free Delivery</h3>
+            <p>On all orders above $1000</p>
+        </div>
+        <div class="feature">
+            <i class="ri-shield-check-line feature-icon"></i>
+            <h3>Premium Quality</h3>
+            <p>Materials sourced globally</p>
+        </div>
+        <div class="feature">
+            <i class="ri-customer-service-2-line feature-icon"></i>
+            <h3>24/7 Support</h3>
+            <p>Dedicated via WhatsApp</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="about">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h2>JAFSI<span class="logo-accent">.</span></h2>
+                <p>Curating exceptional spaces with unparalleled craftsmanship.</p>
+                <div class="socials">
+                    <a href="#"><i class="ri-instagram-line"></i></a>
+                    <a href="#"><i class="ri-facebook-circle-line"></i></a>
+                    <a href="#"><i class="ri-pinterest-line"></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <a href="#home">Home</a>
+                <a href="#collection">Collection</a>
+                <a href="#about">About</a>
+            </div>
+            <div class="footer-contact">
+                <h3>Contact Us</h3>
+                <p><i class="ri-whatsapp-line"></i> +92 92946 686</p>
+                <p><i class="ri-mail-line"></i> hello@jafsifurniture.com</p>
+                <button class="btn btn-primary btn-small mt-4" onclick="openWhatsApp('General Inquiry')">Message on WhatsApp</button>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 JAFSI Furniture. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Fixed WhatsApp Bubble -->
+    <div class="floating-whatsapp" onclick="openWhatsApp('General Inquiry')" title="Chat with us">
+        <i class="ri-whatsapp-line"></i>
+    </div>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
